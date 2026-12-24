@@ -1,2 +1,2 @@
-this is for pull practise only no other functionac
-now practisnig for merge conflict
+this is for pull practise only no other 
+now this is resolved by choosing one of code or writing new code
